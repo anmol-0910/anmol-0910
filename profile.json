@@ -1,0 +1,26 @@
+{
+  "username": "anmol-0910",
+  "name": "Anmol Tiwari",
+  "accent": "#38bdf8",
+  "roles": ["Full-stack developer", "Python & JS builder", "AI & data apps"],
+  "chips": ["anmol-0910", "building in public"],
+  "headlines": [
+    "Full-stack web apps, APIs, and data-driven tools.",
+    "Featured builds: Railway_announcement_engine & micro-warehouse-platform.",
+    "Turning practical workflows into clean software."
+  ],
+  "about": "Full-stack developer building web applications, APIs, and data tools with Python, JavaScript, TypeScript, React, Node.js, FastAPI, Flask, SQL, and MongoDB.",
+  "now": "building full-stack web & AI/data applications.",
+  "links": [
+    {"kind": "linkedin", "label": "LinkedIn", "handle": "in/anmol-tiwari-82189125a", "url": "https://www.linkedin.com/in/anmol-tiwari-82189125a/"},
+    {"kind": "website", "label": "Portfolio", "handle": "anmol-0910.github.io", "url": "https://anmol-0910.github.io/"}
+  ],
+  "work_subtitle": "things I built",
+  "projects": [
+    {"repo": "Railway_announcement_engine", "description": "Real-time multilingual railway announcement translation and voice engine.", "language": "Python", "language_color": "#3572A5"},
+    {"repo": "micro-warehouse-platform", "description": "Micro-warehouse discovery platform with geospatial search and live capacity.", "language": "JavaScript", "language_color": "#f1e05a"},
+    {"repo": "childcare-platform-24x7", "description": "24/7 childcare and daycare discovery platform built with Node and MongoDB.", "language": "JavaScript", "language_color": "#f1e05a"},
+    {"repo": "churn-intelligence-portal", "description": "Customer churn prediction and revenue analytics dashboard.", "language": "Python", "language_color": "#3572A5"}
+  ],
+  "tools": ["py", "js", "ts", "react", "nodejs", "docker", "mongodb", "postgres"]
+}
