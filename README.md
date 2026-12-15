@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/anmol-tiwari-82189125a/"><img src="assets/link-1.svg" width="48%" alt="LinkedIn in/anmol-tiwari-82189125a"></a>
-  <a href="https://anmol-0910.github.io/"><img src="assets/link-2.svg" width="48%" alt="Portfolio anmol-0910.github.io"></a>
+  <a href="https://client-a2-squr.vercel.app/"><img src="assets/link-2.svg" width="48%" alt="Portfolio client-a2-squr.vercel.app"></a>
 </p>
 
 <p align="center">
